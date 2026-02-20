@@ -1,0 +1,146 @@
+.role-analysis {
+  padding: 32px;
+}
+
+.role-header {
+  margin-bottom: 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.role-title-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.role-header-icon {
+  color: var(--primary);
+}
+
+.role-header h2 {
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.role-name-badge {
+  background: var(--primary);
+  color: white;
+  padding: 6px 16px;
+  border-radius: 100px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+  white-space: nowrap;
+}
+
+.match-percentage-container {
+  margin-bottom: 40px;
+}
+
+.match-bar-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.percentage-text {
+  color: var(--primary);
+  font-size: 1.25rem;
+}
+
+.percentage-bar {
+  height: 10px;
+  background: var(--glass-border);
+  border-radius: 100px;
+  overflow: hidden;
+}
+
+.percentage-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary) 0%, var(--secondary) 100%);
+  border-radius: 100px;
+  transition: width 1.5s cubic-bezier(0.17, 0.67, 0.83, 0.67);
+}
+
+.keywords-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.keywords-block h3 {
+  font-size: 1rem;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-primary);
+}
+
+.status-icon-found {
+  color: #4ade80;
+}
+
+.status-icon-missing {
+  color: #fb7185;
+}
+
+.keyword-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.keyword-tag {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+}
+
+.keyword-tag.found {
+  color: #4ade80;
+  border-color: rgba(74, 222, 128, 0.3);
+}
+
+.keyword-tag.missing {
+  color: #fb7185;
+  border-color: rgba(251, 113, 133, 0.3);
+}
+
+.no-keywords {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+.match-stats-banner {
+  padding: 24px;
+  border: 1px solid var(--glass-border);
+  background: rgba(255, 255, 255, 0.02);
+  text-align: center;
+}
+
+.match-stats-banner p {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.match-stats-banner strong {
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .keywords-grid {
+    grid-template-columns: 1fr;
+  }
+}
